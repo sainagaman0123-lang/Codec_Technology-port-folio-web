@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadapala Manohar - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">KM</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="profile-img">
+                <img src="profile.jpg" alt="Kadapala Manohar - Full Stack Developer" class="profile-photo">
+            </div>
+            <h1>Kadapala Manohar</h1>
+            <p class="profession">Full Stack Web Developer</p>
+            <p class="tagline">Building amazing web experiences with modern technologies</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('projects')">View Projects</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">Contact Me</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate Full Stack Developer with expertise in modern web technologies. Currently pursuing B.Tech in Information Technology at Bharat Institute of Engineering and Technology.</p>
+                    <p>Specializing in frontend development with HTML5, CSS3, and JavaScript, and building robust backend systems using Node.js and Express.js. I have hands-on experience with MongoDB for database management.</p>
+                    <p>Quick learner, team player, and problem solver dedicated to creating efficient, scalable web applications.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>5+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10+</h3>
+                        <p>Hackathons</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Coding Hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skills-container">
+                <!-- Skills Sidebar with Photo -->
+                <div class="skills-sidebar">
+                    <div class="skills-profile">
+                        <img src="professional-photo.png" alt="Kadapala Manohar" class="skills-photo">
+                        <div class="skills-info">
+                            <h3>Kadapala Manohar</h3>
+                            <p class="role">Full Stack Developer</p>
+                            <p class="experience">3+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="skills-content">
+                    <!-- Frontend Skills -->
+                    <div class="skills-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-code"></i> Frontend Development
+                        </h3>
+                        <div class="skills-tags">
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="#E34C26" d="M2 5l3 34h22l3-34z"/>
+                                    <path fill="#EF652A" d="M16 8v23.5l18.5-5.5L16 8z"/>
+                                    <path fill="white" d="M8 12h8v2h-7v2h7v2h-8v-6z M16 12h8v2h-8v-2z M16 16h7v2h-7v-2z M8 20h2v2h-2v-2z M12 20h2v2h-2v-2z M16 20h7v2h-7v-2z"/>
+                                </svg>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="#1572B6" d="M2 5l3 34h22l3-34z"/>
+                                    <path fill="#33A9DC" d="M16 8v23.5l18.5-5.5L16 8z"/>
+                                </svg>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="#F7DF1E" d="M0 0h32v32H0z"/>
+                                    <path fill="#000" d="M8 8h16v16H8z" opacity="0.1"/>
+                                </svg>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="#61DAFB" d="M16 12c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4z"/>
+                                    <path fill="none" stroke="#61DAFB" stroke-width="2" d="M16 3c7 0 12 3 12 8s-5 8-12 8-12-3-12-8 5-8 12-8z"/>
+                                    <path fill="none" stroke="#61DAFB" stroke-width="2" d="M16 27c7 0 12-3 12-8s-5-8-12-8-12 3-12 8 5 8 12 8z"/>
+                                </svg>
+                                <span>React</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#09BE63" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="20" font-weight="bold" fill="white" text-anchor="middle">RD</text>
+                                </svg>
+                                <span>Responsive Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Skills -->
+                    <div class="skills-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-server"></i> Backend Development
+                        </h3>
+                        <div class="skills-tags">
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#68A063" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="16" font-weight="bold" fill="white" text-anchor="middle">Node</text>
+                                </svg>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#90C53F" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="14" font-weight="bold" fill="white" text-anchor="middle">EXP</text>
+                                </svg>
+                                <span>Express.js</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#13AA52" width="32" height="32" rx="4"/>
+                                    <circle cx="16" cy="16" r="8" fill="white" opacity="0.3"/>
+                                    <circle cx="16" cy="16" r="4" fill="white"/>
+                                </svg>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#336791" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="14" font-weight="bold" fill="white" text-anchor="middle">SQL</text>
+                                </svg>
+                                <span>SQL</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#000" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="12" font-weight="bold" fill="white" text-anchor="middle">REST</text>
+                                </svg>
+                                <span>REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Others -->
+                    <div class="skills-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-tools"></i> Tools & Technologies
+                        </h3>
+                        <div class="skills-tags">
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#F05032" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="14" font-weight="bold" fill="white" text-anchor="middle">Git</text>
+                                </svg>
+                                <span>Git</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#181717" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="14" font-weight="bold" fill="white" text-anchor="middle">GH</text>
+                                </svg>
+                                <span>GitHub</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#007ACC" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="12" font-weight="bold" fill="white" text-anchor="middle">Code</text>
+                                </svg>
+                                <span>VS Code</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#FF6C37" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="12" font-weight="bold" fill="white" text-anchor="middle">PM</text>
+                                </svg>
+                                <span>Postman</span>
+                            </div>
+                            <div class="skill-tag">
+                                <svg class="skill-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#4CAF50" width="32" height="32" rx="4"/>
+                                    <text x="16" y="22" font-size="12" font-weight="bold" fill="white" text-anchor="middle">UI/UX</text>
+                                </svg>
+                                <span>UI/UX Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProjects('All')">All</button>
+                <button class="filter-btn" onclick="filterProjects('Full Stack')">Full Stack</button>
+                <button class="filter-btn" onclick="filterProjects('Frontend')">Frontend</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be loaded here via API -->
+                <div class="loading">Loading projects...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>9391631853</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>sainagaman0123@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Bachupally, Hyderabad - 500090</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/sainagaman0123-lang" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/kadapala-manohar-b30234352/" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:sainagaman0123@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Kadapala Manohar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
